@@ -39,7 +39,7 @@ Adicto al bicheo 👍
 ## 🌟 Proyectos Destacados
 
 - ⛩️ **[FRUIT ARCADE](https://anxovaldes06.github.io/fruit-arcade/)**: Arcade de precision: mas pequeña la fruta, mas puntos.
-- ⚔️ **[JUEGO ROBLOX RPG MUNDO ABIERTO MEDIEVAL]([https://anxovaldes06](https://github.com/anxovaldes06/JuegoRoblox))**: Juego en desarrollo ...
+- ⚔️ **[JUEGO ROBLOX RPG MUNDO ABIERTO MEDIEVAL](https://github.com/anxovaldes06/JuegoRoblox)**: Juego en desarrollo ...
 
 ---
 ##  CONTACO ⬇️⬇️
